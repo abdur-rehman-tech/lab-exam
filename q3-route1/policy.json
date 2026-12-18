@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "wallpaper": "wallpapers/wallpaper-v1.png",
+  "localUser": "LabAdmin",
+  "localGroups": ["Administrators", "Users"],
+  "minPasswordLength": 8,
+  "maxPasswordAgeDays": 90,
+  "lockoutThreshold": 5,
+  "lockoutMinutes": 15
+}
