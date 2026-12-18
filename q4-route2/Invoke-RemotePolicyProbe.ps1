@@ -100,8 +100,8 @@ $report = [ordered]@{
             IP = $ip
             Status = if ($a) { if ($a.Compliant) { 'COMPLIANT' } else { 'NON-COMPLIANT' } } elseif ($errorsByIp[$ip]) { 'LOGIN/REMOTING FAILED' } else { 'UNREACHABLE' }
             Error  = $errorsByIp[$ip]
-            Audit  = if ($a) { $a | Select-Object ComputerName,OS,OSBuild,RdpEnabled,RdpRequiresNLA,RdpFirewallRules,FirewallProfiles,InboundAllowRules,DiskC }
-            Defrag = if ($d) { $d | Select-Object Command,ExitCode,LogOnClient,Output }
+            Audit  = if ($a) { $a | Select-Object ComputerName,OS,OSBuild,RdpEnabled,RdpRequiresNLA,RdpFirewallRules,FirewallProfiles,InboundAllowRules,DiskC } else { $null }
+            Defrag = if ($d) { $d | Select-Object Command,ExitCode,LogOnClient,Output } else { $null }
         }
     })
 }
